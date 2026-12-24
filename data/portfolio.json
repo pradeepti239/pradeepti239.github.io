@@ -1,0 +1,326 @@
+{
+  "name": "Pradeepti Aryal",
+  "summary": "I am a data engineer who has completed a master’s in computer science at California State University, Fresno. I am open to roles in data engineering, data science, and AI-driven analytics.",
+  "sides": [
+    {
+      "line": "I build data pipelines",
+      "fact": "MS in Computer Science",
+      "note": "California State University, Fresno, CA",
+      "card": "education"
+    },
+    {
+      "line": "I explain what the data says",
+      "fact": "Outstanding Teaching Associate",
+      "note": "Award from California State University, Fresno",
+      "card": "teaching"
+    },
+    {
+      "line": "I train models that protect privacy",
+      "fact": "Federated ECG diagnosis",
+      "note": "Learning without sharing patient data",
+      "card": "projects"
+    },
+    {
+      "line": "I tell stories with data",
+      "fact": "Creative team lead, news presenter",
+      "note": "And a few other roles",
+      "card": "education"
+    }
+  ],
+  "email": "pradeepti239@gmail.com",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/pradeepti-aryal"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Privacy-Preserving Federated ECG Diagnosis using Local Differential Privacy and Secret Sharing",
+      "art": "signal",
+      "points": [
+        "Trained arrhythmia classifiers across separate clients, so patients’ data never had to be pooled.",
+        "Measured what privacy costs in model quality, and tested against data poisoning and malicious clients."
+      ],
+      "tools": "Python, PyTorch, Flower",
+      "url": ""
+    },
+    {
+      "title": "Air Pollution and Asthma Hospitalization in California",
+      "art": "airquality",
+      "points": [
+        "Cleaned 20 EPA files and state health data, then loaded them into a PostgreSQL database I designed from the ER model up.",
+        "Found that high pollution and high asthma rates overlap in the Central Valley."
+      ],
+      "tools": "PostgreSQL, SQL, Python",
+      "url": ""
+    },
+    {
+      "title": "Pathfinding Algorithm Visualizer",
+      "art": "grid",
+      "points": [
+        "Used BFS, Dijkstra’s algorithm, and A* to find shortest paths on loaded or generated maps.",
+        "Drew every cell explored and compared path costs across all three."
+      ],
+      "tools": "C++17",
+      "url": ""
+    },
+    {
+      "title": "AODV Performance Under Mobility and Route Breaks",
+      "art": "delivery",
+      "points": [
+        "Simulated AODV, a wireless routing protocol. Full delivery returned within 3 seconds of a route break when another path existed.",
+        "Changed its C++ code to look for a new route early, and found that this isn’t enough without a clean handoff."
+      ],
+      "tools": "C++, ns-3, Python",
+      "url": ""
+    }
+  ],
+  "illustration": {
+    "caption": "From my research: four clients each keep their own data, and only what they learn is combined. Move the slider to add noise that protects privacy.",
+    "label": "Privacy noise"
+  },
+  "experience": [
+    {
+      "role": "Research Assistant",
+      "place": "College of Science and Mathematics, California State University, Fresno",
+      "dates": "June to December 2026",
+      "text": "Studied privacy and security in machine learning for healthcare data, from preparing the data to training and evaluating models."
+    },
+    {
+      "role": "Software Engineer, Data Operations",
+      "place": "TechKraft (Lalitpur, Nepal) and Abacus Insights (Boston)",
+      "dates": "October 2023 to December 2024",
+      "text": "Automated ETL workflows, cut a reference data job from 30 minutes to 7 with AWS Lambda and Step Functions, tuned pipelines carrying large U.S. healthcare datasets, and worked on a Databricks dashboard and Terraform infrastructure."
+    },
+    {
+      "role": "Data Engineering and Analytics Fellow",
+      "place": "GritFeat Solutions, Kathmandu, Nepal",
+      "dates": "May to July 2023",
+      "text": "Took sample sales data from raw input to analysis with PySpark and Pandas, built dashboards in Tableau and Power BI, and trained Scikit-learn models to forecast sales."
+    },
+    {
+      "role": "Creative Team Lead, earlier Creative Designer",
+      "place": "Digital Media Lab, Deerwalk Institute of Technology (DWIT), Kathmandu, Nepal",
+      "dates": "January 2020 to March 2023",
+      "text": "Designed and maintained college websites, made prototypes, videos, and campaigns for Nepali festivals, then led the creative team."
+    }
+  ],
+  "teaching": {
+    "title": "Outstanding Teaching Associate, 2025–2026",
+    "intro": "Awarded by the Department of Computer Science at California State University, Fresno.",
+    "roles": [
+      {
+        "role": "Graduate Teaching Associate",
+        "place": "Department of Computer Science, California State University, Fresno",
+        "dates": "August 2025 to May 2026",
+        "text": "Led labs of 28 and 34 students in CSCI 150 and CSCI 152E, acting as product owner and stakeholder for each project team. In mock business meetings, I had teams set goals for the scrum cycle and checked that they had tests for the features they were building. At the end of each cycle, they presented their finished features to me. Along the way, I gave feedback, helped brainstorm features, and suggested ways to debug problems."
+      },
+      {
+        "role": "Graphic Design Trainer",
+        "place": "Deerwalk Training Center, Kathmandu, Nepal",
+        "dates": "February to March 2023",
+        "text": "Taught undergraduates Illustrator, Photoshop, and InDesign through hands-on projects."
+      },
+      {
+        "role": "Volunteer Teaching Fellow",
+        "place": "Shree Singhakali Secondary School, Solukhumbu, Nepal",
+        "dates": "December 2022",
+        "text": "Spent a month teaching computer fundamentals at a rural government school, reaching about 200 students and teachers."
+      },
+      {
+        "role": "Volunteer Coding Teacher",
+        "place": "Deerwalk Sifal School, Kathmandu, Nepal",
+        "dates": "September 2021 to February 2022",
+        "text": "Introduced Grades 1 to 5 to programming with Scratch and Code.org, and taught HTML to Grades 4 and 5."
+      }
+    ]
+  },
+  "education": [
+    {
+      "name": "MS in Computer Science",
+      "school": "California State University, Fresno, CA",
+      "start": "2025-01",
+      "end": "2026-12"
+    },
+    {
+      "name": "Data engineering work",
+      "start": "2024-01",
+      "end": "2024-12"
+    },
+    {
+      "name": "B.Sc. in Computer Science and Information Technology",
+      "school": "Deerwalk Institute of Technology (DWIT), Tribhuvan University, Kathmandu, Nepal",
+      "start": "2019-11",
+      "end": "2023-12"
+    }
+  ],
+  "talents": [
+    {
+      "talent": "Mentoring",
+      "picture": "mentoring",
+      "role": "International Student Leader",
+      "dates": "August 2025 to May 2026",
+      "text": "Helped new international students settle in at California State University, Fresno.",
+      "photo": "student-leader.jpg"
+    },
+    {
+      "talent": "Designing",
+      "picture": "designing",
+      "role": "Creative Designer, then Team Lead",
+      "dates": "2020 to 2023",
+      "text": "Made festival campaigns, videos, and websites at DWIT’s Digital Media Lab.",
+      "photo": "festival-design.jpg"
+    },
+    {
+      "talent": "Presenting",
+      "picture": "presenting",
+      "role": "News Presenter, DWIT News",
+      "dates": "Sophomore to junior year",
+      "text": "Presented episodes on college events for its YouTube channel.",
+      "photo": "news-presenting.jpg"
+    },
+    {
+      "talent": "Organizing",
+      "picture": "organizing",
+      "role": "Organizer, DWIT Job Fair",
+      "dates": "May 2022",
+      "text": "Reached out to colleges and looked after visiting companies.",
+      "photo": "job-fair.jpg"
+    },
+    {
+      "talent": "Inventing",
+      "picture": "inventing",
+      "role": "USAID Private Sector Innovation Challenge",
+      "dates": "April 2022",
+      "text": "Placed 4th of 12 teams with a fire alarm system. Presented the business plan to a panel of investors.",
+      "photo": "usaid-challenge.jpg"
+    },
+    {
+      "talent": "Leading",
+      "picture": "leading",
+      "role": "Vice President, Social Service Club",
+      "dates": "Sophomore year",
+      "text": "Led a five-person team organizing health camps and animal welfare fundraisers. During lockdown, we moved online and hosted mental health seminars.",
+      "photo": "social-service-club.jpg"
+    }
+  ],
+  "moments": [
+    {
+      "photo": "teaching-solukhumbu.jpg",
+      "title": "Teaching in Solukhumbu",
+      "note": "December 2022, senior year"
+    },
+    {
+      "photo": "news-presenting.jpg",
+      "title": "Presenting for DWIT News",
+      "note": "Sophomore to junior year"
+    },
+    {
+      "photo": "festival-design.jpg",
+      "title": "Design work",
+      "note": "Sophomore to senior year"
+    },
+    {
+      "photo": "teaching-award.jpg",
+      "title": "Teaching award",
+      "note": "California State University, Fresno, 2025–2026"
+    },
+    {
+      "photo": "usaid-challenge.jpg",
+      "title": "USAID challenge team",
+      "note": "April 2022"
+    },
+    {
+      "photo": "bs-graduation.jpg",
+      "title": "B.Sc. CSIT graduation",
+      "note": "Computer Science and Information Technology graduation ceremony, December 2023 (late due to COVID-19)"
+    },
+    {
+      "photo": "miss-congeniality.jpg",
+      "title": "Miss Congeniality",
+      "note": "Nepal’s Next Super Model, 2019"
+    },
+    {
+      "photo": "mardi-himal.jpg",
+      "title": "Mardi Himal hike",
+      "note": "December 2023"
+    },
+    {
+      "photo": "student-leader.jpg",
+      "title": "International student events",
+      "note": "Fall 2025 and Spring 2026"
+    }
+  ],
+  "skills": {
+    "title": "Skills, from raw data to answers",
+    "steps": [
+      {
+        "name": "Store",
+        "icon": "store",
+        "text": "Where data lives",
+        "tools": [
+          "PostgreSQL",
+          "MySQL",
+          "Snowflake",
+          "Data modeling"
+        ]
+      },
+      {
+        "name": "Process",
+        "icon": "process",
+        "text": "ETL, from raw to clean",
+        "tools": [
+          "Python",
+          "SQL",
+          "PySpark",
+          "Pandas",
+          "Databricks"
+        ]
+      },
+      {
+        "name": "Learn",
+        "icon": "learn",
+        "text": "What it can predict",
+        "tools": [
+          "PyTorch",
+          "Scikit-learn",
+          "Flower",
+          "Federated learning",
+          "Differential privacy"
+        ]
+      },
+      {
+        "name": "Show",
+        "icon": "show",
+        "text": "What people see",
+        "tools": [
+          "Tableau",
+          "Power BI",
+          "Plotly",
+          "Matplotlib"
+        ]
+      }
+    ],
+    "foundation": [
+      {
+        "name": "Cloud and infrastructure",
+        "tools": [
+          "AWS Lambda",
+          "AWS Step Functions",
+          "Terraform",
+          "Git"
+        ]
+      },
+      {
+        "name": "Languages",
+        "tools": [
+          "C",
+          "C++",
+          "Java",
+          "JavaScript"
+        ]
+      }
+    ]
+  }
+}
