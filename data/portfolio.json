@@ -39,8 +39,8 @@
       "title": "Privacy-Preserving Federated ECG Diagnosis using Local Differential Privacy and Secret Sharing",
       "art": "signal",
       "points": [
-        "Trained arrhythmia classifiers across separate clients, so patients’ data never had to be pooled.",
-        "Measured what privacy costs in model quality, and tested against data poisoning and malicious clients."
+        "Randomized each patient’s heartbeat before sharing it, with about 4x less noise than the standard method for the same privacy.",
+        "Trained models across simulated hospitals, with secret sharing so the server sees only their combined update."
       ],
       "tools": "Python, PyTorch, Flower",
       "url": ""
@@ -77,7 +77,7 @@
     }
   ],
   "illustration": {
-    "caption": "From my research: four clients each keep their own data, and only what they learn is combined. Move the slider to add noise that protects privacy.",
+    "caption": "A simplified picture of my research: hospitals keep their own patients’ data and share only what they learn, combined. Move the slider to add noise that protects each heartbeat.",
     "label": "Privacy noise"
   },
   "experience": [

@@ -1,4 +1,4 @@
-import { beat } from './signal.js';
+import { beat, random } from './signal.js';
 
 /* Project pictures. Layers fill the frame; fit="meet" shows everything, and fit="left" also lines it up with the text. */
 const Layer = ({ fit = 'slice', box = '0 64 440 232', children }) => (
@@ -61,11 +61,11 @@ const Tables = () => (
     </Layer>
   </>
 );
-// A heartbeat trace with one irregular beat picked out, which is what the ECG classifier looks for
+// A heartbeat trace with one beat randomized, which is how the project protects a patient's heartbeat
+const rnd = random(11);
 const heartbeat = Array.from({ length: 295 }, (_, i) => {
-  const x = i * 1.5, early = x > 200 && x < 300;
-  const y = early ? 30 * beat((x - 200) / 100) - 58 * Math.exp(-(((x - 252) / 13) ** 2)) + 35 * Math.exp(-(((x - 280) / 12) ** 2)) : 72 * beat((x % 100) / 100);
-  return `${x},${(185 - (early ? -y : y)).toFixed(1)}`;
+  const x = i * 1.5, hidden = x > 207 && x < 298;
+  return `${x},${(185 - 72 * beat((x % 100) / 100) + (hidden && i % 2 ? (rnd() - 0.5) * 62 : 0)).toFixed(1)}`;
 }).join(' ');
 const Signal = () => (
   <>

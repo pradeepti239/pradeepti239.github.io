@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { beat, ease, random } from './signal.js';
 
-/* Four clients' heartbeat signals merge into one average.
+/* Four hospitals' heartbeat signals merge into one average.
    The merge point sweeps across as the card arrives, and the slider adds noise. */
 const N = 420, AMP = [0.8, 1.15, 0.95, 1.1], T = [0.25, 0.16, 0.32, 0.2];
 const COLORS = ['#FFB224', '#A8CFF7', '#6BAEF0', '#5C8FC7'];

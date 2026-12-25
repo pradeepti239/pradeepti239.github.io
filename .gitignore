@@ -1,3 +1,6 @@
 node_modules/
 dist/
 .env
+
+# My own notes
+how-to-run.txt
