@@ -28,35 +28,35 @@ const Grid = () => (
     <Layer>
       {Array.from({ length: COLS * ROWS }, (_, i) => {
         const c = `${i % COLS},${Math.floor(i / COLS)}`, [x, y] = centre(c);
-        return <rect key={c} x={x - 16} y={y - 16} width="32" height="32" fill={walls.has(c) ? '#12263A' : c in cameFrom ? '#B9C9D8' : '#fff'} />;
+        return <rect key={c} x={x - 16} y={y - 16} width="32" height="32" fill={walls.has(c) ? '#12305E' : c in cameFrom ? '#A8CFF7' : '#fff'} />;
       })}
-      <polyline points={route.map((c) => centre(c).join()).join(' ')} fill="none" stroke="#DB9A2F" strokeWidth="8" strokeLinejoin="round" strokeLinecap="round" />
-      {[START, GOAL].map((c) => <circle key={c} cx={centre(c)[0]} cy={centre(c)[1]} r="14" fill="#DB9A2F" />)}
+      <polyline points={route.map((c) => centre(c).join()).join(' ')} fill="none" stroke="#FFB224" strokeWidth="8" strokeLinejoin="round" strokeLinecap="round" />
+      {[START, GOAL].map((c) => <circle key={c} cx={centre(c)[0]} cy={centre(c)[1]} r="14" fill="#FFB224" />)}
     </Layer>
   </>
 );
 const NODES = [[90, 215], [205, 95], [345, 190], [200, 265]];
 const Network = () => (
   <>
-    <Layer>{NODES.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="118" fill="#8AA3BA" fillOpacity=".3" />)}</Layer>
+    <Layer>{NODES.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="118" fill="#6BAEF0" fillOpacity=".3" />)}</Layer>
     <Layer>
-      <path d="M90 215L205 95L345 190" fill="none" stroke="#12263A" strokeWidth="6" />
-      <path d="M90 215L200 265L345 190" fill="none" stroke="#12263A" strokeWidth="4" strokeDasharray="2 12" strokeLinecap="round" />
-      {NODES.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={i === 3 ? 12 : 18} fill={i === 3 ? '#0F5F96' : '#DB9A2F'} />)}
+      <path d="M90 215L205 95L345 190" fill="none" stroke="#12305E" strokeWidth="6" />
+      <path d="M90 215L200 265L345 190" fill="none" stroke="#12305E" strokeWidth="4" strokeDasharray="2 12" strokeLinecap="round" />
+      {NODES.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={i === 3 ? 12 : 18} fill={i === 3 ? '#1467DB' : '#FFB224'} />)}
     </Layer>
   </>
 );
 const Table = ({ x, y, h, rows }) => (
   <g>
-    <rect x={x} y={y} width="135" height={h} fill="#fff" /><rect x={x} y={y} width="135" height="28" fill="#12263A" />
-    {rows.map((w, i) => <rect key={i} x={x + 16} y={y + 46 + i * 24} width={w} height="6" fill="#0F5F96" />)}
+    <rect x={x} y={y} width="135" height={h} fill="#fff" /><rect x={x} y={y} width="135" height="28" fill="#12305E" />
+    {rows.map((w, i) => <rect key={i} x={x + 16} y={y + 46 + i * 24} width={w} height="6" fill="#1467DB" />)}
   </g>
 );
 const Tables = () => (
   <>
-    <Layer><circle cx="330" cy="80" r="150" fill="#D5DFE8" /><circle cx="60" cy="330" r="120" fill="#D5DFE8" /></Layer>
+    <Layer><circle cx="330" cy="80" r="150" fill="#D0E4FA" /><circle cx="60" cy="330" r="120" fill="#D0E4FA" /></Layer>
     <Layer fit="meet">
-      <path d="M175 130H220V95H265M175 175H220V240H265" fill="none" stroke="#12263A" strokeWidth="5" />
+      <path d="M175 130H220V95H265M175 175H220V240H265" fill="none" stroke="#12305E" strokeWidth="5" />
       <Table x={45} y={85} h={150} rows={[90, 64, 98, 52]} /><Table x={265} y={50} h={100} rows={[78, 56]} /><Table x={265} y={188} h={100} rows={[88, 50]} />
     </Layer>
   </>
@@ -69,8 +69,8 @@ const heartbeat = Array.from({ length: 295 }, (_, i) => {
 }).join(' ');
 const Signal = () => (
   <>
-    <Layer><rect x="205" y="0" width="95" height="330" fill="#DB9A2F" fillOpacity=".45" /></Layer>
-    <Layer><polyline points={heartbeat} fill="none" stroke="#12263A" strokeWidth="5" strokeLinejoin="round" /></Layer>
+    <Layer><rect x="205" y="0" width="95" height="330" fill="#FFB224" fillOpacity=".45" /></Layer>
+    <Layer><polyline points={heartbeat} fill="none" stroke="#12305E" strokeWidth="5" strokeLinejoin="round" /></Layer>
   </>
 );
 /* Two charts of real results from the projects */
@@ -82,7 +82,7 @@ const AirQuality = () => (
     {COUNTIES.map(([name, aqi], i) => (
       <g key={name} transform={`translate(0 ${i * 24})`}>
         <text className="name" y="16">{name}</text>
-        <rect x="62" y="3" width={aqi * 3.6} height="17" fill={i < 2 ? '#0F5F96' : '#B9C9D8'} />
+        <rect x="62" y="3" width={aqi * 3.6} height="17" fill={i < 2 ? '#1467DB' : '#A8CFF7'} />
         <text x={68 + aqi * 3.6} y="16">{aqi}</text>
       </g>
     ))}
@@ -96,15 +96,15 @@ const at = (second, packets) => `${24 + (second - FROM) * 15.8},${112 - packets 
 const line = (packets) => packets.map((p, i) => at(FROM + i, p)).join(' ');
 const Delivery = () => (
   <Layer fit="left" box="0 0 280 150">
-    <path d="M24 14H277M24 112H277" stroke="#D5DFE8" />
+    <path d="M24 14H277M24 112H277" stroke="#D0E4FA" />
     <text y="18">20</text><text x="8" y="116">0</text>
-    <polyline points={line(LOST)} fill="none" stroke="#8AA3BA" strokeWidth="3" strokeLinejoin="round" />
-    <polyline points={line(FOUND)} fill="none" stroke="#0F5F96" strokeWidth="3" strokeLinejoin="round" />
+    <polyline points={line(LOST)} fill="none" stroke="#6BAEF0" strokeWidth="3" strokeLinejoin="round" />
+    <polyline points={line(FOUND)} fill="none" stroke="#1467DB" strokeWidth="3" strokeLinejoin="round" />
     <text className="name" x="176" y="34">Another path</text><text x="176" y="103">No other path</text>
     <text x="0" y="143">Packets received per second</text>
   </Layer>
 );
-const ART = { signal: ['#fff', Signal], grid: ['#fff', Grid], airquality: ['#fff', AirQuality], delivery: ['#fff', Delivery], network: ['#EEF3F7', Network], tables: ['#D5DFE8', Tables] };
+const ART = { signal: ['#fff', Signal], grid: ['#fff', Grid], airquality: ['#fff', AirQuality], delivery: ['#fff', Delivery], network: ['#EAF4FF', Network], tables: ['#D0E4FA', Tables] };
 
 export default function Art({ kind }) {
   const [background, Picture] = ART[kind] || ART.network;

@@ -33,7 +33,8 @@ const Roles = ({ items }) => (
 );
 
 export default function App({ data }) {
-  const { teaching, moments } = data;
+  const { teaching } = data;
+  const moments = data.moments.length > 2 ? data.moments : []; // fewer than three photos can't fill the card
   // Moments stays off the page until there are photos for it
   const sections = SECTIONS.filter((s) => s.id !== 'moments' || moments.length > 0);
   const { deck, active, leaving, go } = useDeck(sections.map((s) => s.id));

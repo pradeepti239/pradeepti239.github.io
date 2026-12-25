@@ -1,17 +1,17 @@
 import { useEffect, useState } from 'react';
 import Ridges from './Ridges.jsx';
 
-const RIDGES = ['#D5DFE8', '#B9C9D8', '#8AA3BA', '#5B7C99'];
+const RIDGES = ['#D0E4FA', '#A8CFF7', '#6BAEF0', '#3F8BE0'];
 const FIRST = 2400, TURN = 2000; // milliseconds: how long the first line stays, then each one after it
 
 // Holds the portrait's place until photos/portrait.png is there
 const Silhouette = () => (
   <svg viewBox="0 0 400 560" aria-hidden="true">
-    <path d="M118 210C110 92 150 40 204 40s92 50 86 166c-2 50 12 84 26 120H92c18-36 28-72 26-116z" fill="#2B4560" />
+    <path d="M118 210C110 92 150 40 204 40s92 50 86 166c-2 50 12 84 26 120H92c18-36 28-72 26-116z" fill="#1F4E8C" />
     <path d="M166 250h72v70l-36 26-36-26z" fill="#F3C3AE" />
     <path d="M144 158c0-50 24-80 59-80s59 30 59 80c0 60-28 104-59 104s-59-44-59-104z" fill="#FBD6C6" />
-    <path d="M144 158c4-44 26-66 66-64 30 2 48 24 52 60 6-56-18-86-58-86s-66 34-60 90z" fill="#2B4560" />
-    <path d="M20 560c0-150 34-214 118-236l64 40 62-40c84 22 118 86 118 236z" fill="#0F5F96" />
+    <path d="M144 158c4-44 26-66 66-64 30 2 48 24 52 60 6-56-18-86-58-86s-66 34-60 90z" fill="#1F4E8C" />
+    <path d="M20 560c0-150 34-214 118-236l64 40 62-40c84 22 118 86 118 236z" fill="#1467DB" />
     <path d="M138 324l64 40 62-40 14 20-76 74-78-74z" fill="#fff" />
   </svg>
 );

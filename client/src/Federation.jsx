@@ -4,7 +4,7 @@ import { beat, ease, random } from './signal.js';
 /* Four clients' heartbeat signals merge into one average.
    The merge point sweeps across as the card arrives, and the slider adds noise. */
 const N = 420, AMP = [0.8, 1.15, 0.95, 1.1], T = [0.25, 0.16, 0.32, 0.2];
-const COLORS = ['#DB9A2F', '#B9C9D8', '#8AA3BA', '#6F8599'];
+const COLORS = ['#FFB224', '#A8CFF7', '#6BAEF0', '#5C8FC7'];
 const rnd = random(7);
 const gauss = () => Math.sqrt(-2 * Math.log(rnd())) * Math.cos(2 * Math.PI * rnd());
 const NOISE = AMP.map(() => Array.from({ length: N + 1 }, gauss));
@@ -46,7 +46,7 @@ export default function Federation({ caption, label }) {
   return (
     <div className="federation">
       <svg ref={svg} role="img" aria-label="Four heartbeat traces merge into one averaged trace">
-        {[...COLORS, '#12263A'].map((c, i) => <path key={i} stroke={c} strokeWidth={i < 4 ? 1.75 : 3.5} />)}
+        {[...COLORS, '#12305E'].map((c, i) => <path key={i} stroke={c} strokeWidth={i < 4 ? 1.75 : 3.5} />)}
       </svg>
       <p>{caption}</p>
       <label>{label}
